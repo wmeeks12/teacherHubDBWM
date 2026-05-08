@@ -1,0 +1,272 @@
+/* Reset & base styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f8;
+}
+
+/* App container */
+.app-container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header */
+.app-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Search bar */
+.search-bar {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* Grid layout */
+.resources-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Card styling */
+.resource-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: all 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Hover effect */
+.resource-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* Title */
+.resource-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+/* Description */
+.resource-description {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* Meta info */
+.resource-meta {
+  font-size: 0.8rem;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+/* Link button */
+.resource-link {
+  margin-top: auto;
+  text-decoration: none;
+  color: white;
+  background: #ff0000;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-align: center;
+  transition: background 0.2s;
+}
+
+.resource-link:hover {
+  background: #b30000;
+}
+
+/* No link text */
+.no-link {
+  color: #aaa;
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Category section (if grouping) */
+.category-section {
+  margin-bottom: 40px;
+}
+
+.category-title {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: #333;
+  border-left: 5px solid #ff0000;
+  padding-left: 10px;
+}
+
+/* Position card relative so button can sit inside */
+.resource-card {
+  position: relative;
+}
+
+/* Delete button (top-left corner) */
+.delete-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff0000;
+  border: none;
+  color: white;
+  font-size: 14px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hover effect */
+.delete-btn:hover {
+  background: #ff0000;
+}
+
+.Toastify__toast {
+  border-radius: 10px;
+}
+
+/* Create button */
+.create-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.create-btn:hover {
+  background: #218838;
+}
+
+/* Edit button */
+.edit-btn {
+  position: absolute;
+  top: 10px;
+  right: 45px;
+  background: #ffc107;
+  border: none;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  cursor: pointer;
+}
+
+/* Modal */
+/* Overlay background */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+/* Modal box */
+.modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  width: 400px;
+  max-width: 90%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+/* Title */
+.modal-content h2 {
+  margin: 0 0 10px 0;
+  text-align: center;
+}
+
+/* Inputs */
+.modal-content input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Focus effect */
+.modal-content input:focus {
+  outline: none;
+  border-color: #ff0000;
+}
+
+/* Buttons container */
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+/* Save button */
+.modal-actions button[type="submit"] {
+  background: #ff0000;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Cancel button */
+.modal-actions button[type="button"] {
+  background: #ccc;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Hover effects */
+.modal-actions button:hover {
+  opacity: 0.9;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
